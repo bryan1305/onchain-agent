@@ -48,3 +48,4 @@ PRIVATE_KEY=your_wallet_private_key
 ```bash
 npm start
 ```
+Developer: [@Manokil](https://t.me/Rust0x_726)
