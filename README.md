@@ -25,7 +25,7 @@ An AI-powered blockchain agent that can interact with the Abstract Testnet block
 1. [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the repository:
 
 ```bash
-git clone https://github.com/jarrodwatts/onchain-agent.git
+git clone https://github.com/0xRustPro/onchain-agent.git
 
 cd onchain-agent
 ```
